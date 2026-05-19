@@ -11,9 +11,14 @@
     gap: 30px;
     width: 100% !important;
 
-    @include breakpoint (max-md) {
-        flex-wrap: wrap;
-        gap: 0;
+    @include breakpoint (max-xl) {
+        grid-template-columns: repeat(2, 1fr);
+        display: grid;
+        gap: 0 30px;
+    }
+
+     @include breakpoint (max-sm) {
+        grid-template-columns: repeat(1, 1fr);
     }
 
     .gallery-image {
@@ -26,8 +31,9 @@
         border-radius: 10px;
         z-index: 1;
 
-        @include breakpoint (max-lg) {
-            width: 690px !important;
+         @include breakpoint (max-xl){
+            width: 100% !important;
+            height: 400px;
         }
 
         .icon {
@@ -76,6 +82,10 @@
 
         &.active {
             width: 690px !important;
+
+            @include breakpoint (max-xl){
+                width: initial !important;
+            }
         }
 
         &:hover {

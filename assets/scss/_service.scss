@@ -77,6 +77,14 @@
     position: relative;
     overflow: hidden;
 
+    @include breakpoint (max-xl){
+        height: 290px;
+    }
+
+     @include breakpoint (max-md){
+        height: 307px;
+    }
+
     img {
         @include imgw;
         display: block;

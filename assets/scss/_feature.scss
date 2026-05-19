@@ -14,6 +14,10 @@
        margin-top: 30px;
     }
 
+    @include breakpoint (max-lg){
+        margin-left: 0;
+    }
+
     &.style-right {
         text-align: right;
         margin-right: 50px;
@@ -25,6 +29,11 @@
         }
     }
     .choose-us-list {
+
+        @include breakpoint (max-lg){
+            text-align: center;
+        }
+        
         span {
             color: $white;
             display: inline-block;

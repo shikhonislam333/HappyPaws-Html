@@ -28,6 +28,11 @@
             justify-content: space-between;
             margin-top: 28px;
 
+            @include breakpoint (max-sm){
+                flex-wrap: wrap;
+                gap: 25px;
+            }
+
             .content {
                 h2 {
                     font-size: 48px;

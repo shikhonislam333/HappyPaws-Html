@@ -8,98 +8,7 @@
         
         
 
-        /* ================================
-       Mobile Menu Js Start
-    ================================ */
-    
-      $('#mobile-menu').meanmenu({
-        meanMenuContainer: '.mobile-menu',
-        meanScreenWidth: "1199",
-        meanExpand: ['<i class="far fa-plus"></i>'],
-    });
-
-       $('#mobile-menus').meanmenu({
-        meanMenuContainer: '.mobile-menus',
-        meanScreenWidth: "19920",
-        meanExpand: ['<i class="far fa-plus"></i>'],
-    });
-
-    // মেইন লিঙ্কে ক্লিক করলে ড্রপডাউন ওপেন করার কোড
-     $documentOn.on("click", ".mean-expand", function () {
-        let icon = $(this).find("i");
-
-        if (icon.hasClass("fa-plus")) {
-            icon.removeClass("fa-plus").addClass("fa-minus"); 
-        } else {
-            icon.removeClass("fa-minus").addClass("fa-plus"); 
-        }
-    });
-    
-    $(document).on("click", ".mean-nav li > a", function (e) {
-        let expandBtn = $(this).siblings(".mean-expand");
-        
-        if (expandBtn.length > 0 && $(this).attr('href') === '#') {
-            e.preventDefault(); 
-            expandBtn.trigger("click"); 
-        }
-    });
-
-
-     /* ================================
-        Sidebar Toggle & Sticky Item Logic
-        ================================ */
-
-        // Open offcanvas
-        $(".sidebar__toggle").on("click", function () {
-        $(".offcanvas__info").addClass("info-open");
-        $(".offcanvas__overlay").addClass("overlay-open");
-
-        // Hide sticky item
-        $(".sidebar-sticky-item").fadeOut().removeClass("active");
-        });
-
-        // Close offcanvas
-        $(".offcanvas__close, .offcanvas__overlay").on("click", function () {
-        $(".offcanvas__info").removeClass("info-open");
-        $(".offcanvas__overlay").removeClass("overlay-open");
-
-        // Show sticky item
-        $(".sidebar-sticky-item").fadeIn().addClass("active");
-        });
-
-        /* ================================
-        Body Overlay Js Start
-        ================================ */
-
-        $(".body-overlay").on("click", function () {
-        $(".offcanvas__area").removeClass("offcanvas-opened");
-        $(".df-search-area").removeClass("opened");
-        $(".body-overlay").removeClass("opened");
-
-        // Show sticky item when overlay clicked
-        $(".sidebar-sticky-item").fadeIn().addClass("active");
-        });
-
-        /* ================================
-        Offcanvas Link Click (Optional)
-        ================================ */
-
-        $(".offcanvas a").on("click", function () {
-        $(".sidebar-sticky-item").fadeIn().addClass("active");
-    });
-
-    
-      /* ================================
-       Sticky Header Js Start
-    ================================ */
-
-       $windowOn.on("scroll", function () {
-        if ($(this).scrollTop() > 250) {
-          $("#header-sticky").addClass("sticky");
-        } else {
-          $("#header-sticky").removeClass("sticky");
-        }
-      });      
+            
     /*----------------------------------------------
         # Background Color
         ----------------------------------------------*/
@@ -361,13 +270,13 @@
                 slidesPerView: 3,
             },
             991: {
-                slidesPerView: 2.8,
+                slidesPerView: 2.2,
             },
             767: {
                 slidesPerView: 2,
             },
             575: {
-                slidesPerView: 1.4,
+                slidesPerView: 1,
             },
             400: {
                 slidesPerView: 1,
