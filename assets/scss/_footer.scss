@@ -1,0 +1,303 @@
+.footer-section {
+    background-color: $text-color;
+    position: relative;
+
+    .container {
+        max-width: 1440px;
+    }
+
+    .shape {
+        position: absolute;
+        right: 55px;
+        bottom: 48px;
+    }
+
+    .cta-bg-wrapper {
+        overflow: hidden;
+        margin-top: 60px;
+
+        .container {
+            max-width: 1560px;
+        }
+
+        .cta-bg-item {
+            background-color: rgba(254, 218, 70, 1);
+            padding: 28px 60px;
+            border-radius: 20px;
+            position: relative;
+
+            @include breakpoint (max-xxl) {
+                padding: 28px 30px;
+            }
+
+            .cta-shape-2 {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+
+                @include breakpoint (max-xxl) {
+                    display: none;
+                }
+            }
+
+            .cta-left-content {
+                @include flex;
+                gap: 30px;
+
+                @include breakpoint (max-xxl) {
+                    flex-wrap: wrap;
+                }
+
+                h2 {
+                    font-size: 48px;
+                    font-weight: 400;
+                    font-family: $heading-font-2;
+                }
+
+                .dog-image {
+                    margin-bottom: -28px;
+                    margin-left: -180px;
+
+                    @include breakpoint (max-xxl) {
+                        margin-bottom: 0;
+                        margin-left: 0;
+                    }
+
+                    img {
+                        @include imgw;
+                    }
+                }
+            }
+
+            .cta-right-content {
+                 margin-left: 230px;
+
+                 @include breakpoint (max-xxl) {
+                    margin-left: 0;
+                }
+
+                p {
+                    font-size: 27px;
+                    font-weight: 600;
+                    font-family: $heading-font;
+                    margin-bottom: 24px;
+                    max-width: 456px;
+                    line-height: 37px;
+
+                    @include breakpoint (max-xxl) {
+                        font-size: 24px;
+                    }
+
+                    @include breakpoint (max-md) {
+                        font-size: 16px;
+                    }
+                }
+
+                h3 {
+                    font-size: 26px;
+                    font-weight: 600;
+
+                    a {
+                        color: rgba(6, 50, 49, 0.5);
+                    }
+                }
+            }
+        }
+    }
+}
+
+.footer-widget-wrapper {
+    padding: 60px 0 30px;
+
+    .running-image {
+        margin-top: 90px;
+        text-align: center;
+
+        @include breakpoint (max-xxl) {
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+    }
+
+    .single-footer-widget-item {
+
+        .single-footer-item {
+            display: flex;
+            align-items: start;
+            gap: 90px;
+            margin-bottom: 50px;
+
+            @include breakpoint (max-xxl) {
+                gap: 20px;
+            }
+
+            .widget-item {
+                .widget-title {
+                    margin-bottom: 15px;
+
+                    h2 {
+                        font-size: 22px;
+                        font-weight: 700;
+                        color: rgba(255, 255, 255, 0.6);
+                    }
+                }
+
+                .footer-content {
+                    p {
+                        font-size: 18px;
+                        font-weight: 400;
+                        color: rgba(255, 255, 255, 1);
+                        max-width: 185px;
+
+                        @include breakpoint (max-xxl) {
+                            font-size: 16px;
+                        }
+                    }
+
+                    h3 {
+                        font-size: 18px;
+                        font-weight: 500;
+                        @include flex;
+                        gap: 18px;
+                        margin-bottom: 10px;
+
+                        a {
+                            color: $white;
+                        }
+                    }
+
+                    .list {
+                        li {
+                            @include transition;
+                            font-weight: 500;
+                            font-size: 18px;
+
+                            &:not(:last-child){
+                                margin-bottom: 10px;
+                            }
+
+                            a {
+                                color: $white;
+                            }
+
+                            &:hover {
+                                margin-left: 5px;
+
+                                a {
+                                    color: $theme-color;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        form {
+            max-width: 451px;
+            width: 100%;
+        }
+
+        .form-clt {
+            position: relative;
+
+            input {
+                width: 100%;
+                outline: none;
+                border: none;
+                background-color: $white;
+                line-height: 1;
+                padding: 16px 24px;
+                border-radius: 12px;
+                max-width: 451px;
+                font-size: 18px;
+                font-weight: 500;
+                color: rgba(6, 50, 49, 0.6);
+
+                @include breakpoint (max-xxl) {
+                    font-size: 16px;
+                }
+
+                &::placeholder {
+                    color: rgba(6, 50, 49, 0.6);
+                }
+            }
+
+            .theme-btn {
+                position: absolute;
+                top: 4px;
+                right: 4px;
+                bottom: 4px;
+                background-color: rgba(250, 68, 29, 1);
+                color: $white;
+                padding: 12px 24px;
+                border-radius: 12px;
+                @include transition;
+
+                &:hover {
+                    background-color: $header-color;
+                }
+
+                i {
+                    margin-left: 5px;
+                }
+            }
+        } 
+    }
+}
+
+.footer-bottom {
+    border-top: 1px dashed rgba(255, 255, 255, 0.2);
+
+    .footer-wrapper {
+        @include flex;
+        justify-content: space-between;
+        padding: 30px 0;
+
+        @include breakpoint (max-xxl) {
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        @include breakpoint (max-md) {
+            justify-content: center;
+        }
+
+        p {
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.7);
+
+            @include breakpoint (max-md) {
+                text-align: center;
+                margin: 0 auto;
+            }
+
+            span {
+                color: rgba(250, 68, 29, 1);
+            }
+        }
+
+        .social-icon {
+            @include flex;
+            gap: 10px;
+
+            a {
+                color: $header-color;
+                width: 28px;
+                height: 28px;
+                line-height: 28px;
+                text-align: center;
+                border-radius: 100%;
+                background-color: rgba(255, 255, 255, 1);
+                opacity: 35%;
+
+                &:hover {
+                    color: $white;
+                    background-color: $theme-color;
+                    opacity: initial;
+                }
+            }
+        }
+    }
+}

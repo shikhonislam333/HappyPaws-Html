@@ -1,0 +1,508 @@
+.faq-section {
+    background: rgba(255, 244, 242, 1);
+    border-radius: 20px;
+    margin: 0 60px;
+    position: relative;
+    z-index: 1;
+
+     @include breakpoint (max-xl4){
+        margin: 0 40px;
+    }
+
+     @include breakpoint (max-xxxl){
+        margin: 0 30px;
+    }
+
+    @include breakpoint (max-xxl){
+        margin: 0 25px;
+    }
+
+     @include breakpoint (max-xl){
+        margin: 0 20px;
+    }
+
+    .faq-shape {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+
+         @include breakpoint (max-xxl){
+            display: none;
+         }
+
+        img {
+            @include imgw;
+        }
+    }
+}
+
+.faq-wrapper {
+     .faq-content {
+        .icon-item {
+            @include flex;
+            gap: 15px;
+            margin-top: 60px;
+
+            @include breakpoint (max-xxl){
+                margin-top: 30px;
+            }
+
+            .icon {
+                width: 56px;
+                height: 56px;
+                line-height: 56px;
+                text-align: center;
+                background-color: rgba(250, 68, 29, 0.1);
+                border-radius: 100%;
+                color: rgba(250, 68, 29, 1);
+            }
+
+            .content {
+                span {
+                    font-size: 15px;
+                    font-weight: 400;
+                    color: rgba(6, 50, 49, 1);
+                }
+
+                h3 {
+                    font-size: 20px;
+                    font-weight: 700;
+
+                    a {
+                        color: rgba(250, 68, 29, 1);
+                    }
+                }
+            }
+        }
+    }
+
+    .accordion-box {
+        position: relative;
+
+        .block {
+            position: relative;
+            background-color: transparent;
+            border: 1px solid rgba(6, 50, 49, 0.1);
+            margin-bottom: 20px;
+            line-height: 1;
+            border-radius: 6px;
+            max-width: 937px;
+
+            .acc-btn {
+                position: relative;
+                font-size: 24px;
+                color: rgba(6, 50, 49, 1);
+                font-weight: 700;
+                font-family: $heading-font;
+                cursor: pointer;
+                -webkit-transition: all 500ms ease;
+                transition: all 500ms ease;
+                padding: 28.5px 25px;
+                text-transform: capitalize;
+
+                @include breakpoint (max-xxl){
+                    padding-right: 60px;
+                    line-height: 1.4;
+                    font-size: 20px;
+                }
+
+                 @include breakpoint (max-lg){
+                    padding: 25px 20px;
+                    padding-right: 80px;
+                }
+
+                @include breakpoint (max-xxs){
+                    font-size: 18px;
+                }
+
+
+                .icon {
+                    position: absolute;
+                    right: 30px;
+                    top: 22px;
+                    width: 35px;
+                    height: 35px;
+                    font-size: 16px;
+                    line-height: 35px;
+                    background-color: $white;
+                    color: $theme-color;
+                    -webkit-transition: all 500ms ease;
+                    transition: all 500ms ease;
+                    border-radius: 50%;
+                    text-align: center;
+
+                     @include breakpoint (max-xxl){
+                        right: 18px;
+                    }
+
+                    &::before {
+                        color: $theme-color;
+                    }
+                }
+            }
+
+            .acc-content {
+                position: relative;
+                display: none;
+                padding: 30px 25px;
+                padding-top: 0;
+
+                @include breakpoint (max-xxs){
+                    margin-top: 10px;
+                }
+
+                .content {
+                    position: relative;
+
+                    .text {
+                        line-height: 175%;
+                        font-size: 18px;
+                        font-weight: 500;
+                        color: #101010;
+                        max-width: 810px;
+                        letter-spacing: -0.02em;
+                        opacity: 0.8;
+
+                        @include breakpoint (max-xl){
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .accordion-box .block .acc-content.current {
+        display: block;
+    }
+
+    .accordion-box .block .acc-btn.active .icon:before {
+        content: "\f00d";
+    }
+
+    .accordion-box .block:last-child {
+        margin-bottom: 0;
+    }
+
+    .active-block {
+        background-color: #fff !important;
+        border: 1px solid rgba(250, 68, 29, 1) !important;
+
+        .acc-btn {
+            color: $theme-color !important;
+        }
+
+        .icon {
+            background-color: $theme-color !important;
+            color: $white !important;
+
+            &::before {
+                 color: $white !important;
+            }
+        }
+    }
+}
+
+.faq-section-2 {
+    border-radius: 20px;
+    margin: 0 60px;
+    position: relative;
+
+    @include breakpoint (max-xxl) {
+        margin: 0 15px;
+    }
+
+    .left-shape {
+        position: absolute;
+        left: 0;
+        bottom: 40px;
+
+        @include breakpoint (max-xxl) {
+            display: none;
+        }
+    }
+
+    .right-shape {
+        position: absolute;
+        top: 60px;
+        right: 0;
+
+        @include breakpoint (max-xxl) {
+            display: none;
+        }
+    }
+}
+
+.faq-wrapper-3 {
+
+    .faq-box {
+        background-color: $theme-color-2;
+        padding: 50px;
+        border-radius: 16px;
+
+        .content-item {
+            display: flex;
+            align-items: start;
+
+            h3 {
+                color: $white;
+                font-size: 27px;
+                font-weight: 600;
+            }
+        }
+
+        p {
+            color: $white;
+            font-size: 18px;
+            font-weight: 500;
+            max-width: 372px;
+            margin-bottom: 32px;
+            margin-top: 110px;
+        }
+
+        .theme-btn-main {
+            background-color: $white;
+
+            .theme-btn-arrow-left {
+                background-color: $theme-color-2;
+                color: $white;
+            }
+
+            .theme-btn-arrow-right {
+                background-color: $theme-color-2;
+                color: $white;
+            }
+
+            .theme-btn {
+                color: $header-color;
+            }
+        }
+    }
+
+    .faq-content-item {
+        .accordion-box {
+            position: relative;
+
+            .block {
+                position: relative;
+                background: rgba(229, 213, 198, 0.15);
+                box-shadow: 8px 8px 32px rgba(0, 0, 0, 0.08);
+                backdrop-filter: blur(5px);
+                margin-bottom: 20px;
+                line-height: 1;
+                border-radius: 16px;
+                max-width: 937px;
+
+                .acc-btn {
+                    position: relative;
+                    font-size: 22px;
+                    color: rgba(118, 46, 46, 1);
+                    font-weight: 700;
+                    font-family: $heading-font;
+                    cursor: pointer;
+                    -webkit-transition: all 500ms ease;
+                    transition: all 500ms ease;
+                    padding: 28.5px 25px;
+                    text-transform: capitalize;
+
+                    @include breakpoint (max-xxl){
+                        padding-right: 60px;
+                        line-height: 1.4;
+                        font-size: 20px;
+                    }
+
+                    @include breakpoint (max-lg){
+                        padding: 25px 20px;
+                        padding-right: 80px;
+                    }
+
+                    @include breakpoint (max-xxs){
+                        font-size: 18px;
+                    }
+
+
+                    .icon {
+                        position: absolute;
+                        right: 30px;
+                        top: 22px;
+                        width: 35px;
+                        height: 35px;
+                        font-size: 16px;
+                        line-height: 35px;
+                        background-color: $white;
+                        color: $theme-color;
+                        -webkit-transition: all 500ms ease;
+                        transition: all 500ms ease;
+                        border-radius: 50%;
+                        text-align: center;
+
+                        @include breakpoint (max-xxl){
+                            right: 18px;
+                        }
+
+                        &::before {
+                            color: $theme-color;
+                        }
+                    }
+                }
+
+                .acc-content {
+                    position: relative;
+                    display: none;
+                    padding: 30px 25px;
+                    padding-top: 0;
+
+                    @include breakpoint (max-xxs){
+                        margin-top: 10px;
+                    }
+
+                    .content {
+                        position: relative;
+
+                        .text {
+                            line-height: 175%;
+                            font-size: 18px;
+                            font-weight: 500;
+                            color: rgba(81, 68, 58, 1);
+                            max-width: 740px;
+                            letter-spacing: -0.02em;
+                            opacity: 0.8;
+
+                            @include breakpoint (max-xl){
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .accordion-box .block .acc-content.current {
+            display: block;
+        }
+
+        .accordion-box .block .acc-btn.active .icon:before {
+            content: "\f00d";
+        }
+
+        .accordion-box .block:last-child {
+            margin-bottom: 0;
+        }
+
+        .active-block {
+            background-color: rgba(229, 213, 198, 1) !important;
+
+            .acc-btn {
+                color: rgba(118, 46, 46, 1) !important;
+            }
+
+            .icon {
+                background-color: $theme-color !important;
+                color: $white !important;
+
+                &::before {
+                    color: $white !important;
+                }
+            }
+        }
+    }
+}
+
+ .faq-items {
+    margin-top: 30px;
+    text-align: center;
+
+    .accordion {
+
+        .accordion-item {
+            border: none;
+            margin-bottom: 25px;
+            background: $white;
+            padding: 0;
+            border-radius: 8px !important;
+
+            h2 {
+                button {
+                    font-size: 24px;
+                    line-height: 1;
+                    font-weight: 600;
+                    box-shadow: none;
+                    border-top-left-radius: 8px !important;
+                    border-top-right-radius: 8px !important;
+                    padding: 24px 20px;
+                    font-family: $heading-font;
+                    color: $header-color;
+
+                    @include breakpoint (max-xxl){
+                        font-size: 20px;
+                        padding: 24px 16px;
+                    }
+
+                    @include breakpoint (max-sm){
+                        font-size: 16px;
+                        padding: 24px 16px;
+                    }
+                }
+            }
+            .accordion-body {
+                background-color: rgba(246, 237, 217, 1);
+                p {
+                    color: $text-color;
+                    line-height: 32px;
+                    font-weight: 400;
+                    font-size: 16px;
+                    text-align: left;
+
+                    @include breakpoint(max-sm) {
+                        width: 100%;
+                        font-size: 14px;
+                        line-height: 28px;
+                    }
+                }
+            }
+        }
+        .accordion-button {
+            background-color: $theme-color;
+            color: $white !important;
+
+            &::after {
+                display: none;
+            }
+            &::before {
+                position: absolute;
+                content: "\2b";
+                font-family: $fa;
+                font-weight: 700;
+                top: 13px;
+                right: 22px;
+                font-size: 14px;
+                text-align: center;
+                @include transition;
+                color: $theme-color;
+                width: 35px;
+                height: 35px;
+                line-height: 35px;
+                border-radius: 100px;
+                text-align: center;
+                background-color: $white;
+
+                @include breakpoint (max-xxl) {
+                    width: 30px;
+                    height: 30px;
+                    line-height: 30px;
+                }
+            }
+        }
+        .accordion-button.collapsed {
+            background-color: rgba(246, 237, 217, 1);
+            color: $header-color !important;
+            
+            &::before {
+                content: "\f068";
+                font-family: $fa;
+                color: $white;
+                background-color: $theme-color;
+            }
+        }
+    }
+}

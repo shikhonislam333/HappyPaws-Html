@@ -1,0 +1,425 @@
+.pricing-section {
+    position: relative;
+    z-index: 9;
+    margin-top: -35px;
+
+     @include breakpoint (max-xl4) {
+        margin-top: 120px;
+        background-color: #FA441D;
+        padding-top: 120px !important;
+        overflow: hidden;
+     }
+
+    @include breakpoint (max-xxl) {
+        margin-top: 0;
+        overflow: hidden;
+        padding-top: 100px !important;
+    }
+
+     @include breakpoint (max-lg) {
+        padding-top: 80px !important;
+    }
+
+    .pricing-image {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: -1;
+
+        img {
+            @include imgw;
+        }
+
+         @include breakpoint (max-xxxl) {
+            display: none;
+        }
+    }
+
+    .section-title-area {
+        .sub-title {
+            color: $white;
+
+            img {
+                filter: brightness(0) invert(1);
+            }
+        }
+
+        .nav {
+            border: none;
+            justify-self: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 100px;
+            padding: 15px 30px;
+            
+            .nav-tabs {
+                border-bottom: 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            .nav-link {
+                font-size: 18px;
+                font-weight: 600;
+                text-transform: capitalize;
+                border: 0;
+                border-radius: 0;
+                padding: 7px 56px;
+                position: relative;
+                background: transparent;
+                z-index: 2;
+                color: $white;
+                margin-bottom: 0;
+
+                &::before {
+                    position: absolute;
+                    content: "";
+                    right: 0px;
+                    top: 50%;
+                    transform: translateY(-50%) translateX(50%);
+                    border: 3px solid $white;
+                    width: 59px;
+                    height: 30px;
+                    border-radius: 30px;
+                }
+                &::after {
+                    position: absolute;
+                    content: "";
+                    right: -24px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 22px;
+                    height: 22px;
+                    border-radius: 30px;
+                    background: $white;
+                    z-index: 1;
+                }
+                &:first-child {
+                    padding-left: 0;
+                }
+                &:last-child {
+                    padding-right: 0;
+                    &::after {
+                        display: none;
+                    }
+                    &::before {
+                        display: none;
+                    }
+                }
+                &.active {
+                    color: rgba(255, 255, 255, 0.5);
+
+                    &::after {
+                        right: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .left-shape {
+        position: absolute;
+        left: 60px;
+        top: -210px;
+
+         @include breakpoint (max-xxxl) {
+            display: none;
+         }
+    }
+
+    .right-shape {
+        position: absolute;
+        right: 60px;
+        top: -210px;
+
+        @include breakpoint (max-xxxl) {
+            display: none;
+         }
+    }
+}
+
+.pricing-card-items {
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 8px 8px 32px rgba(36, 12, 135, 0.07);
+    border-radius: 16px;
+    padding: 50px;
+    @include flex;
+    justify-content: space-between;
+    margin-top: 30px;
+
+    @include breakpoint (max-xxl) {
+       flex-wrap: wrap;
+       gap: 30px;
+       padding: 30px;
+    }
+
+    .pricing-header {
+        h3 {
+            color: $white;
+            font-weight: 700;
+        }
+
+        span {
+            color: $white;
+        }
+
+        h4 {
+            color: $white;
+            font-size: 56px;
+            font-weight: 400;
+            font-family: $heading-font-2;
+            margin-top: 30px;
+            margin-bottom: 30px;
+
+            @include breakpoint (max-xxl) {
+              font-size: 45px;
+            }
+        }
+
+        .theme-btn-main {
+            background-color: $white;
+
+            .theme-btn-arrow-left {
+                background-color: $header-color;
+                color: $white;
+            }
+
+            .theme-btn-arrow-right {
+                background-color: $header-color;
+                color: $white;
+            }
+
+           .theme-btn {
+              color: $header-color;
+           }
+        }
+    }
+
+    .pricing-content {
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        padding-left: 40px;
+
+        @include breakpoint (max-xxl) {
+           border-left: none;
+           padding-left: 0;
+        }
+
+        p {
+            color: $white;
+            font-size: 18px;
+            font-weight: 500;
+            max-width: 232px;
+            margin-bottom: 40px;
+        }
+
+        .pricing-lsit {
+            li {
+                color: $white;
+                font-size: 18px;
+                font-weight: 500;
+
+                img {
+                    margin-right: 10px;
+                }
+
+                &:not(:last-child) {
+                    margin-bottom: 15px;
+                }
+            }
+        }
+    }
+
+    &.style-2-item {
+        box-shadow: 8px 8px 32px rgba(36, 12, 135, 0.07);
+        background-color: $white;
+        position: relative;
+        overflow: hidden;
+
+        h5 {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            background-color: rgba(255, 197, 63, 1);
+            padding: 10px 40px;
+            text-align: center;
+            right: -35px;
+            position: absolute;
+            top: 18px;
+            transform: rotate(45deg);
+        }
+
+        .pricing-header {
+            h3 {
+                color: $header-color;
+            }
+
+            span {
+                color: rgba(28, 28, 28, 0.5);
+            }
+
+            h4 {
+                color: $header-color;
+            }
+
+            .theme-btn-main {
+                background-color: $theme-color;
+
+                .theme-btn-arrow-left {
+                    background-color: $white;
+                    color: $theme-color;
+                }
+
+                .theme-btn-arrow-right {
+                    background-color: $white;
+                    color: $theme-color;
+                }
+
+                .theme-btn {
+                  color: $white;
+               }
+            }
+        }
+
+        .pricing-content {
+            border-left: 1px solid rgba(0, 0, 0, 0.1);
+            padding-left: 40px;
+
+             @include breakpoint (max-xxl) {
+               border-left: none;
+              padding-left: 0;
+            }
+
+            p {
+                color: rgba(28, 28, 28, 0.7);
+            }
+
+            .pricing-lsit {
+                li {
+                    color: #1C1C1C;
+                }
+            }
+        }
+    }
+}
+
+.pricing-section-2 {
+    position: relative;
+
+    .section-title-area {
+        .sub-title {
+            color: $white;
+
+            img {
+                filter: brightness(0) invert(1);
+            }
+        }
+
+        .nav {
+            border: none;
+            justify-self: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 100px;
+            padding: 15px 30px;
+            
+            .nav-tabs {
+                border-bottom: 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            .nav-link {
+                font-size: 18px;
+                font-weight: 600;
+                text-transform: capitalize;
+                border: 0;
+                border-radius: 0;
+                padding: 7px 56px;
+                position: relative;
+                background: transparent;
+                z-index: 2;
+                color: $white;
+                margin-bottom: 0;
+
+                &::before {
+                    position: absolute;
+                    content: "";
+                    right: 0px;
+                    top: 50%;
+                    transform: translateY(-50%) translateX(50%);
+                    border: 3px solid $white;
+                    width: 59px;
+                    height: 30px;
+                    border-radius: 30px;
+                }
+                &::after {
+                    position: absolute;
+                    content: "";
+                    right: -24px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 22px;
+                    height: 22px;
+                    border-radius: 30px;
+                    background: $white;
+                    z-index: 1;
+                }
+                &:first-child {
+                    padding-left: 0;
+                }
+                &:last-child {
+                    padding-right: 0;
+                    &::after {
+                        display: none;
+                    }
+                    &::before {
+                        display: none;
+                    }
+                }
+                &.active {
+                    color: rgba(255, 255, 255, 0.5);
+
+                    &::after {
+                        right: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .left-shape {
+        position: absolute;
+        top: 125px;
+        left: 0;
+
+        @include breakpoint (max-xxxl) {
+            display: none;
+        }
+    }
+
+    .right-shape {
+        position: absolute;
+        bottom: 45%;
+        right: 0;
+
+        @include breakpoint (max-xxxl) {
+            display: none;
+        }
+    }
+
+    .top-shape {
+        position: absolute;
+        top: 85px;
+        right: 625px;
+    }
+
+    .line-shape-2 {
+      margin-top: 120px;
+      margin-left: 255px;
+      margin-right: 255px;
+
+      @include breakpoint (max-xxl) {
+        display: none;
+      }
+    }
+}
+

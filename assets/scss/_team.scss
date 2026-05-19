@@ -1,0 +1,406 @@
+.team-wrapper {
+
+    .team-left-content {
+        .text {
+            font-size: 18px;
+            font-weight: 500;
+            max-width: 335px;
+            margin-top: 15px;
+            border-bottom: 1px solid rgba(6, 50, 49, 0.2);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        .author-icon {
+            @include flex;
+            gap: 15px;
+
+            .icon {
+                width: 56px;
+                line-height: 59px;
+                height: 59px;
+                text-align: center;
+                background-color: rgba(250, 68, 29, 0.1);
+                text-align: center;
+                color: $white;
+                border-radius: 50%;
+                position: relative;
+            }
+
+            .content {
+                .number {
+                    font-weight: 700;
+                    font-size: 20px;
+
+                    a {
+                        color: $header-color;
+
+                        &:hover {
+                            color: $theme-color;
+                        }
+                    }
+                }
+
+                span {
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: $header-color;
+                    font-family: $heading-font;
+                    margin-bottom: 5px;
+                    display: inline-block;
+                }
+            }
+        }
+    }
+
+    .team-card-item {
+
+        .team-image {
+            position: relative;
+            border-radius: 10px;
+
+            img {
+                @include imgw;
+                border-radius: 10px;
+                display: block;
+            }
+        }
+
+        .team-content {
+            @include flex;
+            justify-content: space-between;
+            margin-top: 20px;
+
+            .content {
+                h3 {
+                    a {
+                        &:hover {
+                            color: $theme-color;
+                        }
+                    }
+                }
+
+                span {
+                    color: rgba(6, 50, 49, 1);
+                }
+            }
+
+            .icon {
+                width: 28px;
+                height: 28px;
+                line-height: 28px;
+                text-align: center;
+                border-radius: 100px;
+                background-color: rgba(31, 41, 55, 0.35);
+                color: $white;
+                cursor: pointer;
+                @include transition;
+
+                &:hover {
+                    background-color: $theme-color;
+                }
+            }
+        }
+    }
+}
+
+.team-details-wrapper {
+    .team-details-image {
+        overflow: hidden;
+        border-radius: 12px;
+        
+        img {
+            @include imgw;
+            border-radius: 12px;
+        }
+    }
+
+    .team-details-content {
+        margin-left: 30px;
+        background-color: rgba(255, 244, 242, 1);
+        border-radius: 10px;
+        padding: 45px 40px;
+
+        @include breakpoint (max-xl){
+            margin-left: 0;
+        }
+
+        .offer {
+            background-color: $theme-color;
+            color: $white;
+            padding: 8px 10px;
+            border-radius: 6px;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+        
+        .team-infrom {
+            margin-top: 30px;
+
+            li {
+                display: flex;
+                gap: 100px;
+                align-items: center;
+                color: $header-color;
+                font-size: 16px;
+                font-weight: 500;
+
+                @include breakpoint (max-xl){
+                    display: grid;
+                    gap: 20px;
+                }
+
+                span {
+                    color: $header-color;
+                    font-size: 16px;
+                    font-weight: 500;
+                    flex-basis: 28%;
+                }
+
+                &:not(:last-child) {
+                    margin-bottom: 12px;
+                }
+            }
+        }
+
+        h5 {
+            font-size: 16px;
+            font-weight: 500;
+            margin-top: 60px;
+        }
+        
+        .social-icon {
+            display: flex;
+            margin-top: 30px;
+            gap: 15px;
+                
+            a {
+                color: $theme-color;
+                background: rgba(255, 255, 255, 1);
+                width: 48px;
+                height: 48px;
+                line-height: 48px;
+                display: inline-block;
+                text-align: center;
+                border-radius: 50%;
+
+                &:hover {
+                    background-color: $theme-color;
+                    color: $white;
+                }
+            }
+        }
+    }
+
+    .team-middle-items {
+        .team-skill-area {
+            margin-top: 60px;
+
+            .skill-content {
+                margin-right: 60px;
+
+                @include breakpoint (max-xl){
+                    margin-right: 0;
+                }
+
+                h3 {
+                    font-size: 32px;
+                    font-weight: 600;
+                    margin-bottom: 20px;
+                }
+
+                .progress-wrap {
+                    .pro-items {
+                        width: 100%;
+            
+                        &:not(:last-child){
+                            margin-bottom: 30px;
+                        }
+                        .pro-head {
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            margin-bottom: 10px;
+            
+                            .title {
+                                color: $header-color;
+                            }
+                            
+                            .point {
+                                font-size: 16px;
+                                color: $header-color;
+                            }
+                        }
+                        .progress {
+                            background-color: rgba(255, 244, 242, 1);
+                            justify-content: flex-start;
+                            align-items: center;
+                            position: relative;
+                            display: flex;
+                            height: 6px;
+                            width: 100%;
+                        }
+                        
+                        .progress-value {
+                            animation: load 3s normal forwards;
+                            border-radius: 0;
+                            background: $theme-color;
+                            height: 6px;
+                            width: 0;
+                        }
+                        .style-two{
+                            animation: load2 3s normal forwards;
+                        }
+                        .style-three{
+                            animation: load3 3s normal forwards;
+                        }
+                        @keyframes load {
+                            0% { width: 0; }
+                            100% { width: 69%; }
+                        }
+                        @keyframes load2 {
+                            0% { width: 0; }
+                            100% { width: 80%; }
+                        }
+                        @keyframes load3 {
+                            0% { width: 0; }
+                            100% { width: 98%; }
+                        }
+                    }
+                }
+            }
+
+            .career-content {
+                h4 {
+                    font-size: 32px;
+                    font-weight: 600;
+                    margin-bottom: 20px;
+                }
+
+                ul {
+                    li {
+                        display: flex;
+                        gap: 20px;
+
+                        &:not(:last-child){
+                            margin-bottom: 20px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .team-bottom-items {
+        margin-top: 120px;
+        border-radius: 10px;
+        background-color: rgba(255, 244, 242, 1);
+        padding: 80px 60px;
+
+        @include breakpoint (max-xl){
+            margin-top: 100px;
+            padding: 50px;
+        }
+
+        @include breakpoint (max-lg){
+            margin-top: 80px;
+        }
+
+        @include breakpoint (max-md){
+           padding: 40px 30px;
+        }
+
+        @include breakpoint (max-sm){
+           padding: 30px;
+        }
+        
+
+        .team-left-items {
+            p {
+                margin-top: 20px;
+            }
+
+            .phone-icon {
+                display: flex;
+                gap: 10px;
+                border-radius: 70px;
+                border: 1px solid #3D4857;
+                display: inline-flex;
+                padding: 20px;
+                font-weight: 600;
+                line-height: 1;
+                margin-top: 30px;
+
+                .icon {
+                    color: $header-color;
+                }
+            }
+        }
+
+        .team-right-items {
+            margin-left: 80px;
+
+            @include breakpoint (max-xl){
+                margin-left: 0;
+            }
+
+            .contact-form-box {
+                margin-top: 30px;
+
+                .form-clt {
+                    input,textarea {
+                        outline: none;
+                        width: 100%;
+                        color: $header-color;
+                        padding-bottom: 20px;
+                        border: none;
+                        background: transparent;
+                        border-bottom: 1px solid rgba(15, 23, 42, .2);
+                        text-transform: capitalize;
+
+                        &::placeholder {
+                            color: $header-color;
+                        }
+                    }
+
+                    textarea {
+                        padding-bottom: 120px;
+                    }
+
+                    .form {
+                    .single-select {
+                        border: none;
+                        border-bottom: 1px solid rgba(15, 23, 42, .2);
+                        background-color: transparent;
+                        width: 100%;
+                        height: initial;
+                        line-height: initial;
+                        text-transform: capitalize;
+                        color: $header-color;
+                        padding-bottom: 20px;
+                        border-radius: 0;
+
+                        .current {
+                            color: $header-color;
+                        }
+
+                        &::after {
+                            border-bottom: 2px solid $header-color;
+                            border-right: 2px solid $header-color;
+                            width: 8px;
+                            height: 8px;
+                            right: 12px;
+                        }
+
+                        .list {
+                            width: 100%;
+                        }
+                    }
+                }
+                }
+            }
+        }
+    }
+}

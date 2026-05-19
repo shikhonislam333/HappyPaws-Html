@@ -1,0 +1,42 @@
+.cta-banner-section {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    margin: 0 60px;
+
+    @include breakpoint (max-xxl){
+        margin: 0;
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+    }
+}
+
+.cta-banner-wrap{
+    border-radius: 20px 20px 0 0;
+    height: 800px !important;
+    position: relative;
+    overflow: hidden;
+
+    @include breakpoint (max-lg){
+      height: 490px !important;
+    }
+
+    .vec-1 {
+        position: absolute;
+        top: 35%;
+        left: 11%;
+    }
+
+    .vec-2 {
+        position: absolute;
+        top: 31%;
+        right: 14%;
+    }
+
+    .marquee-section {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+}

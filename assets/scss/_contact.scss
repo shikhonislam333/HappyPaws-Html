@@ -1,0 +1,427 @@
+
+
+.appointment-section {
+    position: relative;
+    z-index: 9;
+
+    &::before {
+        @include before;
+        background: linear-gradient(90deg, #063231 0%, rgba(6, 50, 49, 0) 69.13%);
+        z-index: -1;
+    }
+
+    .left-shape {
+        position: absolute;
+        left: 0;
+        bottom: 135px;
+
+        @include breakpoint (max-xxxl) {
+            display: none;
+        }
+    }
+
+    .man-shape {
+        position: absolute;
+        left: 30px;
+        bottom: 0;
+
+        img {
+            @include imgw;
+        }
+
+        @include breakpoint (max-xl4) {
+            max-width: 250px;
+            left: 0;
+        }
+
+         @include breakpoint (max-xxxl) {
+            max-width: 185px;
+            left: -30px;
+        }
+
+        @include breakpoint (max-xxl) {
+            display: none;
+        }
+    }
+}
+
+.appointment-wrapper {
+    position: relative;
+
+    .shape {
+        position: absolute;
+        left: 60px;
+        top: 0;
+
+        @include breakpoint (max-xxl) {
+            display: none;
+        }
+    }
+
+    &.style-2 {
+        .shape {
+            position: absolute;
+            left: 39%;
+            top: 0;
+
+            @include breakpoint (max-xxl) {
+                display: none;
+            }
+        }
+
+        .appointment-box {
+            .appointment-content {
+                .contact-form-box {
+                    .theme-btn {
+                        background-color: $theme-color;
+
+                        &::before {
+                            @include before;
+                            width: 0px;
+                            background-color: $header-color;
+                            @include transition;
+                            border-radius: 6px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .appointment-box {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 40px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        max-width: 800px;
+        width: 100%;
+        margin-left: 100px;
+
+        @include breakpoint (max-xxl) {
+            padding: 30px;
+            max-width: initial;
+            width: initial;
+            margin-left: 0;
+        }
+
+        .appointment-content {
+
+            .section-title {
+
+                .sub-title {
+                    img {
+                        filter: brightness(0) invert(1);
+                    }
+                }
+                h2 {
+                    color: $white;
+                    font-size: 35px;
+
+                    @include breakpoint (max-xxl) {
+                        font-size: 30px;
+                    }
+                }
+            }
+
+            .text {
+                color: $white;
+                max-width: 518px;
+                font-size: 18px;
+                font-weight: 500;
+                margin-top: 15px;
+            }
+
+            .contact-form-box {
+                margin-top: 30px;
+                padding-top: 30px;
+                border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+                .form-clt {
+                    input,textarea {
+                        outline: none;
+                        width: 100%;
+                        color: rgba(6, 50, 49, 1);
+                        padding: 15px 20px;
+                        border: none;
+                        background: $white;
+                        text-transform: capitalize;
+                        border-radius: 6px;
+
+                        &::placeholder {
+                            color: rgba(6, 50, 49, 1);
+                        }
+                    }
+
+                    textarea {
+                        padding-bottom: 120px;
+                    }
+
+                    .form {
+                    .single-select {
+                        border: none;
+                        background-color: $white;
+                        width: 100%;
+                        height: initial;
+                        line-height: initial;
+                        text-transform: capitalize;
+                        color: rgba(6, 50, 49, 1);
+                        padding: 18px 20px;
+                        border-radius: 0;
+                        border-radius: 6px;
+
+                        .current {
+                            color: rgba(6, 50, 49, 1);
+                        }
+
+                        &::after {
+                            border-bottom: 2px solid rgba(6, 50, 49, 1);
+                            border-right: 2px solid rgba(6, 50, 49, 1);
+                            width: 8px;
+                            height: 8px;
+                            right: 20px;
+                        }
+
+                        .list {
+                            width: 100%;
+                        }
+                    }
+                }
+                }
+
+                .theme-btn {
+                    background-color: rgba(6, 50, 49, 1);
+                    color: $white;
+                    width: 100%;
+                    border-radius: 6px;
+                    padding: 18px 0;
+                    position: relative;
+                    @include transition;
+                    display: inline-block;
+
+                    i {
+                        margin-left: 5px;
+                    }
+
+                    &::before {
+                        @include before;
+                        width: 0px;
+                        background-color: $theme-color;
+                        @include transition;
+                        border-radius: 6px;
+                    }
+
+                &:hover {
+                    z-index: 9;
+
+                    &::before {
+                        width: 100%;
+                        z-index: -1;
+                    }
+                }
+                }
+            }
+        }
+    }
+}
+
+.appointment-section-2 {
+    position: relative;
+
+    .left-shape {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+
+        img {
+            @include imgw;
+        }
+
+         @include breakpoint (max-xxxl) {
+            max-width: 500px;
+        }
+
+         @include breakpoint (max-xxl) {
+            display: none;
+        }
+    }
+}
+
+.contact-us-card-item {
+    border: 1px solid rgba(3, 7, 13, 0.12);
+    padding: 30px;
+    border-radius: 10px;
+
+    .contact-image {
+        img {
+            @include imgw;
+            border-radius: 10px;
+        }
+    }
+
+    .contact-content {
+        margin-top: 30px;
+
+        h2 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 10px;
+
+            @include breakpoint (max-xxl) {
+                font-size: 28px;
+            }
+        }
+
+        span {
+            color: rgba(3, 7, 13, 0.7);
+            font-size: 16px;
+            font-weight: 400;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 10px;
+
+            @include breakpoint (max-xxl) {
+                font-size: 22px;
+            }
+
+            a {
+                color: $header-color;
+            }
+        }
+
+        .theme-btn {
+            background-color: $theme-color;
+            color: $white;
+            width: 100%;
+            border-radius: 6px;
+            padding: 18px 0;
+            position: relative;
+            @include transition;
+            display: inline-block;
+            margin-top: 15px;
+            text-align: center;
+
+            i {
+                margin-left: 5px;
+            }
+
+            &::before {
+                @include before;
+                width: 0px;
+                background-color: rgba(6, 50, 49, 1);
+                @include transition;
+                border-radius: 6px;
+            }
+
+        &:hover {
+            z-index: 9;
+
+            &::before {
+                width: 100%;
+                z-index: -1;
+            }
+        }
+     }
+    }
+}
+
+.contact-map-wrapper {
+    .contact-map {
+        iframe {
+            width: 100%;
+            height: 686px;
+
+            @include breakpoint (max-xxl) {
+                height: 580px;
+            }
+
+            @include breakpoint (max-lg) {
+                height: 550px;
+            }
+
+            @include breakpoint (max-md) {
+                height: 450px;
+            }
+
+            @include breakpoint (max-sm) {
+                height: 350px;
+            }
+        }
+    }
+
+    .contact-from-box {
+        background-color: rgba(252, 238, 237, 1);
+        padding: 70px 60px;
+        margin-left: 30px;
+
+        @include breakpoint (max-xxl) {
+            margin-left: 0;
+            padding: 30px;
+        }
+
+        h2 {
+            font-size: 48px;
+            margin-bottom: 32px;
+
+            @include breakpoint (max-xxl) {
+                font-size: 30px;
+                margin-bottom: 25px;
+            }
+        }
+
+        .form-clt {
+                input,textarea {
+                    outline: none;
+                    width: 100%;
+                    color: $header-color;
+                    padding: 16px 25px;
+                    background: $white;
+                    border: 1px solid rgba(3, 7, 13, 0.12);
+                    text-transform: capitalize;
+                    color: $header-color;
+
+                    &::placeholder {
+                        color: $header-color;
+                    }
+                }
+
+                textarea {
+                    padding-bottom: 120px;
+                }
+
+                .form {
+                .single-select {
+                    padding: 19px 25px;
+                    background: $white;
+                    border: 1px solid rgba(3, 7, 13, 0.12);
+                    width: 100%;
+                    height: initial;
+                    line-height: initial;
+                    text-transform: capitalize;
+                    color: $header-color;
+                    border-radius: 0;
+
+                    .current {
+                        color: $header-color;
+                    }
+
+                    &::after {
+                        border-bottom: 2px solid $header-color;
+                        border-right: 2px solid $header-color;
+                        width: 8px;
+                        height: 8px;
+                        right: 12px;
+                    }
+
+                    .list {
+                        width: 100%;
+                    }
+                }
+            }
+         }
+    }
+}
